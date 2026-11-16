@@ -1,70 +1,89 @@
 {
-  "updatedAt": "2026-11-10T00:00:00",
+  "updatedAt": "2026-11-16T21:49:00",
   "routes": [
     {
       "number": "5",
-      "name": "Богоявленская пл. — 15 мкрн",
-      "description": "Через центр"
-    },
-    {
-      "number": "21",
-      "name": "Красная площадь — Ярославль-Главный",
-      "description": ""
-    },
-    {
-      "number": "49",
-      "name": "Улица Свободы — 15 мкрн",
+      "name": "Богоявленская пл. — Осташинское кладб.",
       "description": ""
     }
   ],
   "stops": [
-    { "name": "Красная площадь" },
-    { "name": "Богоявленская площадь" },
-    { "name": "Улица Свободы" },
-    { "name": "15-й микрорайон" },
-    { "name": "Ярославль-Главный" }
+    { "name": "Богоявленская пл." },
+    { "name": "ул. Первомайская" },
+    { "name": "Красная пл." },
+    { "name": "ул. Республиканская" },
+    { "name": "ул. Победы" },
+    { "name": "пл. Карла Маркса" },
+    { "name": "Обл. онкологическая б-ца" },
+    { "name": "ЯМЗ" },
+    { "name": "НИИМСК" },
+    { "name": "Лакокраска" },
+    { "name": "Техуглерод (ТРЦ «РИО»)" },
+    { "name": "ТЦ Омега" },
+    { "name": "Трамвайное депо" },
+    { "name": "ул. Елены Колесовой" },
+    { "name": "ул. Урицкого" },
+    { "name": "пр-т Дзержинского" },
+    { "name": "Пельменная" },
+    { "name": "ул. Громова" },
+    { "name": "Осташинское кладб." },
+    { "name": "ТРЦ РИО" },
+    { "name": "Красная пл. (пр-т Октября)" },
+    { "name": "пл. Волкова" },
+    { "name": "ул. Комсомольская" }
   ],
   "trips": [
     {
       "routeNumber": "5",
       "direction": "forward",
       "dayType": "weekday",
-      "startTime": "06:30",
+      "startTime": "09:40",
       "stops": [
-        { "stopName": "Богоявленская площадь", "time": "06:30", "order": 1 },
-        { "stopName": "Улица Свободы", "time": "06:42", "order": 2 },
-        { "stopName": "15-й микрорайон", "time": "07:05", "order": 3 }
+        { "stopName": "Богоявленская пл.", "time": "09:40", "order": 1 },
+        { "stopName": "ул. Первомайская", "time": "09:41", "order": 2 },
+        { "stopName": "Красная пл.", "time": "09:43", "order": 3 },
+        { "stopName": "ул. Республиканская", "time": "09:45", "order": 4 },
+        { "stopName": "ул. Победы", "time": "09:47", "order": 5 },
+        { "stopName": "пл. Карла Маркса", "time": "09:49", "order": 6 },
+        { "stopName": "Обл. онкологическая б-ца", "time": "09:51", "order": 7 },
+        { "stopName": "ЯМЗ", "time": "09:53", "order": 8 },
+        { "stopName": "НИИМСК", "time": "09:55", "order": 9 },
+        { "stopName": "Лакокраска", "time": "09:58", "order": 10 },
+        { "stopName": "Техуглерод (ТРЦ «РИО»)", "time": "10:00", "order": 11 },
+        { "stopName": "ТЦ Омега", "time": "10:02", "order": 12 },
+        { "stopName": "Трамвайное депо", "time": "10:04", "order": 13 },
+        { "stopName": "ул. Елены Колесовой", "time": "10:06", "order": 14 },
+        { "stopName": "ул. Урицкого", "time": "10:08", "order": 15 },
+        { "stopName": "пр-т Дзержинского", "time": "10:10", "order": 16 },
+        { "stopName": "Пельменная", "time": "10:12", "order": 17 },
+        { "stopName": "ул. Громова", "time": "10:14", "order": 18 },
+        { "stopName": "Осташинское кладб.", "time": "10:16", "order": 19 }
       ]
     },
     {
       "routeNumber": "5",
       "direction": "backward",
       "dayType": "weekday",
-      "startTime": "07:00",
+      "startTime": "10:30",
       "stops": [
-        { "stopName": "15-й микрорайон", "time": "07:00", "order": 1 },
-        { "stopName": "Улица Свободы", "time": "07:20", "order": 2 },
-        { "stopName": "Богоявленская площадь", "time": "07:35", "order": 3 }
-      ]
-    },
-    {
-      "routeNumber": "21",
-      "direction": "forward",
-      "dayType": "weekday",
-      "startTime": "06:45",
-      "stops": [
-        { "stopName": "Красная площадь", "time": "06:45", "order": 1 },
-        { "stopName": "Ярославль-Главный", "time": "07:10", "order": 2 }
-      ]
-    },
-    {
-      "routeNumber": "49",
-      "direction": "forward",
-      "dayType": "weekday",
-      "startTime": "07:15",
-      "stops": [
-        { "stopName": "Улица Свободы", "time": "07:15", "order": 1 },
-        { "stopName": "15-й микрорайон", "time": "07:40", "order": 2 }
+        { "stopName": "Осташинское кладб.", "time": "10:30", "order": 1 },
+        { "stopName": "ул. Громова", "time": "10:32", "order": 2 },
+        { "stopName": "Пельменная", "time": "10:34", "order": 3 },
+        { "stopName": "пр-т Дзержинского", "time": "10:36", "order": 4 },
+        { "stopName": "ул. Урицкого", "time": "10:38", "order": 5 },
+        { "stopName": "Трамвайное депо", "time": "10:40", "order": 6 },
+        { "stopName": "ТЦ Омега", "time": "10:42", "order": 7 },
+        { "stopName": "ТРЦ РИО", "time": "10:44", "order": 8 },
+        { "stopName": "Лакокраска", "time": "10:47", "order": 9 },
+        { "stopName": "НИИМСК", "time": "10:49", "order": 10 },
+        { "stopName": "ЯМЗ", "time": "10:51", "order": 11 },
+        { "stopName": "Обл. онкологическая б-ца", "time": "10:53", "order": 12 },
+        { "stopName": "пл. Карла Маркса", "time": "10:55", "order": 13 },
+        { "stopName": "ул. Победы", "time": "10:57", "order": 14 },
+        { "stopName": "ул. Республиканская", "time": "10:59", "order": 15 },
+        { "stopName": "Красная пл. (пр-т Октября)", "time": "11:01", "order": 16 },
+        { "stopName": "пл. Волкова", "time": "11:03", "order": 17 },
+        { "stopName": "ул. Комсомольская", "time": "11:05", "order": 18 }
       ]
     }
   ]
